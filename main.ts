@@ -7,13 +7,14 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The winning line, picked from 8 drafted candidates for the strongest
-// unexpected twist + concrete detail + one-breath payoff:
-// a 3 AM ice-maker jam escalates into a hostage negotiation with a bag
-// of frozen peas — vivid, specific, and nothing like the usual
-// "alarm didn't go off" excuses.
+// Revision (final round): the R1 entry ranked 1459/2324 (score 465136,
+// below a 50% win rate) — the ice-maker hostage concept did not land with
+// the judge. The new line, picked from 18 candidates by rubric (9/10) and
+// swapped pairwise head-to-head, is a three-beat escalation with a dark
+// payoff: the dog ate the charger, then the backup charger, then looked at
+// me like I was next. 112 chars, inside the 1-180 gate.
 const ENTRY =
-  "I missed standup because my fridge's ice maker jammed at 3 AM and I spent the whole morning negotiating a hostage release with a bag of frozen peas.";
+  "I missed standup because my dog ate my laptop charger, my backup charger, and then looked at me like I was next.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? ".";
 mkdirSync(outDir, { recursive: true });
